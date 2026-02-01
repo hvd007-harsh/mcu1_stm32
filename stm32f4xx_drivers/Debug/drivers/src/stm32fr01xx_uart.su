@@ -1,0 +1,10 @@
+../drivers/src/stm32fr01xx_uart.c:26:6:USART_PeriClockControl	16	static
+../drivers/src/stm32fr01xx_uart.c:41:9:USART_GetFlagStatus	16	static
+../drivers/src/stm32fr01xx_uart.c:62:6:USART_Init	24	static
+../drivers/src/stm32fr01xx_uart.c:177:6:USART_SendData	32	static
+../drivers/src/stm32fr01xx_uart.c:239:6:USART_ReceiveData	32	static
+../drivers/src/stm32fr01xx_uart.c:316:9:USART_SendDataIT	32	static
+../drivers/src/stm32fr01xx_uart.c:355:9:USART_ReceiveDataIT	32	static
+../drivers/src/stm32fr01xx_uart.c:391:6:USART_ClearFlag	16	static
+../drivers/src/stm32fr01xx_uart.c:411:6:USART_SetBaudRate	40	static
+../drivers/src/stm32fr01xx_uart.c:489:6:USART_PeripheralControl	16	static

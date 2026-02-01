@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;stm32f4xx_drivers/drivers/inc/stm32fr07xx.h&apos; to &apos;stm32fr01xx_gpio.h&apos;" description="Rename resource &apos;stm32fr07xx.h&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="drivers/inc/stm32fr07xx.h" name="stm32fr01xx_gpio.h" stamp="1656598480494" updateReferences="true"/>
+</session>

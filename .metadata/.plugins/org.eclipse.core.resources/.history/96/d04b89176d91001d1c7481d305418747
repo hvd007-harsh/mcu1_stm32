@@ -1,0 +1,15 @@
+/*
+ * stm32fr01xx_uart.c
+ *
+ *  Created on: 11-Jan-2023
+ *      Author: harsh
+ */
+
+/*
+ *
+ */
+
+void USART_TXRX(){
+
+}
+

@@ -1,0 +1,2 @@
+../drivers/src/stm32f401xx_rcc.c:9:10:RCC_GetPCLK2Value	24	static
+../drivers/src/stm32f401xx_rcc.c:41:10:RCC_GetPCLK1Value	24	static

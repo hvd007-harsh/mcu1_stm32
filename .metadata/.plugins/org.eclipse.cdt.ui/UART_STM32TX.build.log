@@ -1,0 +1,10 @@
+23:52:15 **** Incremental Build of configuration Debug for project UART_STM32TX ****
+make -j12 all 
+arm-none-eabi-size   UART_STM32TX.elf 
+   text	   data	    bss	    dec	    hex	filename
+   8428	     20	   1636	  10084	   2764	UART_STM32TX.elf
+Finished building: default.size.stdout
+ 
+
+23:52:15 Build Finished. 0 errors, 0 warnings. (took 315ms)
+

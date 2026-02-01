@@ -1,0 +1,10 @@
+17:06:47 **** Incremental Build of configuration Debug for project RTC_TimeClock ****
+make -j12 all 
+arm-none-eabi-size   RTC_TimeClock.elf 
+   text	   data	    bss	    dec	    hex	filename
+  12676	    120	   1792	  14588	   38fc	RTC_TimeClock.elf
+Finished building: default.size.stdout
+ 
+
+17:06:48 Build Finished. 0 errors, 0 warnings. (took 391ms)
+

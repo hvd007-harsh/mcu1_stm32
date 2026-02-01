@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="org.eclipse.ui.texteditor.GotoLineAction$GotoLineDialog_dialogBounds">
+		<item key="DIALOG_X_ORIGIN" value="165"/>
+		<item key="DIALOG_Y_ORIGIN" value="349"/>
+	</section>
+	<section name="org.eclipse.ui.texteditor.FindReplaceDialog">
+		<item key="wrap" value="true"/>
+		<item key="casesensitive" value="false"/>
+		<item key="wholeword" value="false"/>
+		<item key="incremental" value="false"/>
+		<item key="isRegEx" value="false"/>
+		<item key="selection" value="RCC"/>
+		<list key="findhistory">
+			<item value="RCC_"/>
+			<item value="RCC"/>
+			<item value="HAL_GPIO_Toggle "/>
+			<item value="main"/>
+			<item value="RISING"/>
+			<item value="FALLING"/>
+			<item value="IT_FALLING]"/>
+			<item value="IT_FALLING"/>
+			<item value="IT"/>
+			<item value="USART1"/>
+			<item value="if(pUSARTx == USART1){"/>
+			<item value="I2C"/>
+			<item value="I2C_RX"/>
+			<item value="I2C_RXNE"/>
+			<item value="Tx_buf"/>
+		</list>
+		<list key="replacehistory">
+			<item value="I2C"/>
+			<item value="SPI1"/>
+			<item value="dummy_write"/>
+			<item value="SPI"/>
+			<item value=""/>
+			<item value="RCC_BASEADDR"/>
+			<item value="AHB1_BASEADDR"/>
+		</list>
+	</section>
+	<section name="org.eclipse.ui.texteditor.FindReplaceDialog_dialogBounds">
+		<item key="DIALOG_X_ORIGIN" value="399"/>
+		<item key="DIALOG_Y_ORIGIN" value="576"/>
+		<item key="DIALOG_WIDTH" value="414"/>
+		<item key="DIALOG_HEIGHT" value="454"/>
+		<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-15|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+	</section>
+</section>

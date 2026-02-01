@@ -1,0 +1,4 @@
+../Src/015uart_tx.c:8:6:USART1_Init	8	static
+../Src/015uart_tx.c:19:6:USART1_GPIOInit	24	static
+../Src/015uart_tx.c:39:6:delay	16	static
+../Src/015uart_tx.c:43:5:main	8	static
